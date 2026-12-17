@@ -1,4 +1,4 @@
-:log info "GEOIP_RU: SagerNet build 2026-12-17T02:09:32Z (8757 IPv4 prefixes)"
+:log info "GEOIP_RU: SagerNet build 2026-12-17T09:32:49Z (8757 IPv4 prefixes)"
 :log info "GEOIP_RU: update started"
 
 /ip firewall address-list
